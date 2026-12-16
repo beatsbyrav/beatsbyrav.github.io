@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Games</title>
-<meta name="description" content="Playable browser games: checkers against the computer and a chicken road-crossing game.">
+<meta name="description" content="Play AI poker, checkers against the computer, and Chicken Crossing in your browser.">
 <link rel="stylesheet" href="styles.css?v=orange-2026-12-16">
+<link rel="stylesheet" href="poker.css?v=20261216-1">
 </head>
 <body>
 <header class="site-nav">
@@ -27,15 +28,56 @@
     <div class="wrap">
       <p class="eyebrow">Interactive</p>
       <h1>Play a game</h1>
-      <p class="summary">Two games I built in vanilla JavaScript, no libraries. They run right here in the browser.</p>
+      <p class="summary">Play AI poker, Chicken Crossing, or Checkers right here in the browser.</p>
     </div>
   </header>
 
   <div class="wrap main">
+    <section aria-labelledby="poker-title" id="poker">
+      <article class="case">
+        <div class="case-body">
+          <p class="tag"><span class="case-num">01</span> Play chips only</p>
+          <h3 id="poker-title">AI Poker</h3>
+          <p class="copy">Play heads-up Texas Hold'em against the computer. Start with 200 play chips each. No signup, deposits, or prizes.</p>
+          <div class="pk-table">
+            <div class="pk-top"><span id="pkPhase">Ready to play</span><span id="pkDealer">Blinds 5 / 10</span></div>
+            <div class="pk-seat">
+              <p>Computer <strong><span id="pkCpu">200</span> chips</strong></p>
+              <div id="pkOpponent" class="pk-cards" role="group" aria-label="Computer's cards"></div>
+            </div>
+            <div class="pk-center">
+              <p class="pk-pot">Pot <strong id="pkPot">0</strong></p>
+              <div id="pkBoard" class="pk-cards pk-board" role="group" aria-label="Community cards"></div>
+            </div>
+            <div class="pk-seat">
+              <p>You <strong><span id="pkYou">200</span> chips</strong></p>
+              <div id="pkPlayer" class="pk-cards" role="group" aria-label="Your cards"></div>
+            </div>
+          </div>
+          <p id="pkStatus" class="game-status pk-status" role="status" tabindex="-1">Deal a hand to start.</p>
+          <div class="pk-actions" role="group" aria-label="Poker actions">
+            <button class="game-btn" id="pkFold" type="button" disabled>Fold</button>
+            <button class="game-btn" id="pkCall" type="button" disabled>Check</button>
+            <button class="game-btn" id="pkBet" type="button" disabled>Bet</button>
+          </div>
+          <div class="pk-actions pk-match" role="group" aria-label="Match controls">
+            <button class="game-btn pk-deal" id="pkDeal" type="button" disabled>Deal hand</button>
+            <button class="game-btn" id="pkReset" type="button" disabled>Reset chips</button>
+          </div>
+          <noscript><p class="caveat">Enable JavaScript to play poker.</p></noscript>
+          <details class="pk-rules">
+            <summary>How to play</summary>
+            <p>Make your best five-card hand from your two cards and the five shared cards. Check if nothing is owed, call to match a bet, bet or raise to put in more, or fold to give up the pot.</p>
+            <p>Blinds are 5 and 10 chips. This table uses fixed bets: 10 before and on the flop, 20 on the turn and river, with at most one raise per round. A short stack can go all in; you never bet more than the other player can match. If no one folds, the best hand wins, or equal hands split the pot. Reset chips starts a fresh match.</p>
+          </details>
+        </div>
+      </article>
+    </section>
+
     <section aria-labelledby="chicken-title">
       <article class="case">
         <div class="case-body">
-          <p class="tag"><span class="case-num">01</span> Playable in the browser</p>
+          <p class="tag"><span class="case-num">02</span> Playable in the browser</p>
           <h3 id="chicken-title">Chicken crossing</h3>
           <p class="copy">Why did the chicken cross the road? To get to the other side, if you can dodge the traffic. Each crossing speeds the cars up. You get three lives.</p>
           <p class="game-status" id="chStatus" role="status">Loading...</p>
@@ -61,7 +103,7 @@
     <section aria-labelledby="checkers-title">
       <article class="case">
         <div class="case-body">
-          <p class="tag"><span class="case-num">02</span> Playable in the browser</p>
+          <p class="tag"><span class="case-num">03</span> Playable in the browser</p>
           <h3 id="checkers-title">Checkers</h3>
           <p class="copy">You play green against the computer. Captures are forced, kings move both ways. Tap one of your pieces, then a highlighted square.</p>
           <p class="game-status" id="ckStatus" role="status">Loading...</p>
@@ -82,6 +124,7 @@
 </main>
 <script src="checkers.js"></script>
 <script src="chicken.js"></script>
+<script src="poker.js?v=20261216-1" defer></script>
 </body>
 </html>
 
