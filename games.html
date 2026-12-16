@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games | Varun Ravichandran</title>
+<meta name="description" content="Playable browser games built by Varun Ravichandran: checkers against the computer and a chicken road-crossing game.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Varun Ravichandran</a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="games.html" aria-current="page">Games</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="book.html">Book with me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="site">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Interactive</p>
+      <h1>Play a game</h1>
+      <p class="summary">Two games I built in vanilla JavaScript, no libraries. They run right here in the browser.</p>
+    </div>
+  </header>
+
+  <div class="wrap main">
+    <section aria-labelledby="chicken-title">
+      <article class="case">
+        <div class="case-body">
+          <p class="tag"><span class="case-num">01</span> Playable in the browser</p>
+          <h3 id="chicken-title">Chicken crossing</h3>
+          <p class="copy">Why did the chicken cross the road? To get to the other side, if you can dodge the traffic. Each crossing speeds the cars up. You get three lives.</p>
+          <p class="game-status" id="chStatus" role="status">Loading...</p>
+          <div class="ch-stage">
+            <canvas class="ch-canvas" id="chCanvas" width="480" height="576" aria-label="Chicken crossing game board"></canvas>
+            <div class="ch-pad" aria-label="Movement controls">
+              <button class="up" type="button" data-dx="0" data-dy="-1" aria-label="Move up">&#8593;</button>
+              <button class="left" type="button" data-dx="-1" data-dy="0" aria-label="Move left">&#8592;</button>
+              <button class="down" type="button" data-dx="0" data-dy="1" aria-label="Move down">&#8595;</button>
+              <button class="right" type="button" data-dx="1" data-dy="0" aria-label="Move right">&#8594;</button>
+            </div>
+          </div>
+          <div class="game-row">
+            <button class="game-btn" id="chNew" type="button">New game</button>
+            <span class="game-score" id="chScore"></span>
+          </div>
+          <p class="ch-keys">Arrow keys or WASD on a keyboard, swipe or the arrow buttons on a touch screen.</p>
+          <p class="tools">JavaScript &middot; canvas &middot; no libraries</p>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="checkers-title">
+      <article class="case">
+        <div class="case-body">
+          <p class="tag"><span class="case-num">02</span> Playable in the browser</p>
+          <h3 id="checkers-title">Checkers</h3>
+          <p class="copy">You play green against the computer. Captures are forced, kings move both ways. Tap one of your pieces, then a highlighted square.</p>
+          <p class="game-status" id="ckStatus" role="status">Loading...</p>
+          <div class="ck-board" id="ckBoard" role="group" aria-label="Checkers board"></div>
+          <div class="game-row">
+            <button class="game-btn" id="ckNew" type="button">New game</button>
+            <span class="game-score" id="ckScore"></span>
+          </div>
+          <p class="tools">JavaScript &middot; CSS grid &middot; no libraries</p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>Varun Ravichandran</span>
+      <span>Albany, New York</span>
+    </footer>
+  </div>
+</main>
+<script src="checkers.js"></script>
+<script src="chicken.js"></script>
+</body>
+</html>

@@ -5,108 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Varun Ravichandran | Operations, Data &amp; Applied AI</title>
 <meta name="description" content="Tools and systems Varun Ravichandran built or helped build to improve day-to-day operations.">
-<style>
-:root{
-  --bg:#f6f7f9;
-  --card:#ffffff;
-  --edge:#e3e6eb;
-  --ink:#17202e;
-  --muted:#5a6575;
-  --accent:#1d4ed8;
-  --accent-soft:#eef2ff;
-  --green:#15803d;
-  --amber:#b45309;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 var(--sans);text-align:left;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,dl,dd{margin:0}
-.wrap{width:min(100% - 40px,980px);margin-inline:auto}
-a{color:var(--accent)}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-
-/* hero */
-.hero{background:var(--card);border-bottom:1px solid var(--edge);padding:64px 0 54px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:44px;align-items:center}
-.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-.hero h1{font-size:clamp(2.3rem,6vw,3.6rem);line-height:1.06;letter-spacing:-.02em;margin:12px 0 16px;font-weight:800}
-.summary{max-width:56ch;color:var(--muted);font-size:1.06rem}
-.avatar-col{text-align:center}
-.avatar{width:min(220px,52vw);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50%;border:4px solid var(--card);box-shadow:0 0 0 1px var(--edge),0 14px 34px rgba(23,32,46,.14);display:block}
-.avatar-cap{margin-top:12px;font-size:.8rem;color:var(--muted)}
-.nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;border-radius:9px;border:1px solid var(--edge);padding:10px 20px;font-size:.95rem;font-weight:600;text-decoration:none;background:var(--card);color:var(--ink);transition:box-shadow .15s ease,border-color .15s ease}
-.btn:hover{border-color:#c3ccd8;box-shadow:0 4px 14px rgba(23,32,46,.08);text-decoration:none}
-.btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn-primary:hover{background:#1a45c2;border-color:#1a45c2;color:#fff}
-
-/* main */
-.main{padding:10px 0 34px}
-section+section{margin-top:48px}
-.h-label{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-h2{font-size:clamp(1.7rem,4.2vw,2.2rem);line-height:1.15;margin:8px 0 22px;letter-spacing:-.01em}
-
-/* project cards */
-.case{background:var(--card);border:1px solid var(--edge);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(23,32,46,.05)}
-.case+.case{margin-top:20px}
-.case-body{padding:26px 28px 28px}
-.case .tag{display:flex;align-items:center;gap:10px;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.case-num{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;border-radius:8px;background:var(--accent-soft);color:var(--accent);font-size:.8rem;letter-spacing:0}
-.case h3{font-size:clamp(1.3rem,3.2vw,1.65rem);line-height:1.2;margin:10px 0 12px;letter-spacing:-.01em}
-.copy{max-width:73ch;color:var(--muted);font-size:.97rem}
-.flow{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.flow li{margin:0;min-width:0;background:var(--bg);border:1px solid var(--edge);border-left:3px solid var(--accent);border-radius:8px;padding:11px 13px;font-size:.85rem;line-height:1.45;color:var(--ink)}
-@media(max-width:640px){.flow{grid-template-columns:minmax(0,1fr);gap:8px}}
-.caveat{margin-top:16px;color:var(--muted);font-size:.86rem;line-height:1.55;border-left:3px solid var(--amber);padding-left:12px}
-.caveat strong{color:var(--amber)}
-.tools{margin-top:16px;font-size:.84rem;color:var(--muted)}
-.tools::before{content:'Built with: ';font-weight:600;color:var(--ink)}
-
-/* video */
-.demo{margin:18px 0 0}
-.video{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--edge);background:#000}
-.demo figcaption{margin-top:9px;font-size:.82rem;color:var(--muted)}
-
-/* checkers game */
-.checkers-front{padding-top:clamp(24px,4vw,44px)}
-.ck-status{margin:16px 0 14px;font-size:.9rem;font-weight:600;color:var(--ink);background:var(--accent-soft);border:1px solid #dbe3fb;border-radius:8px;padding:11px 14px;overflow-wrap:break-word}
-.ck-board{display:grid;grid-template-columns:repeat(8,1fr);width:min(100%,440px);margin-inline:auto;aspect-ratio:1/1;border:1px solid var(--edge);border-radius:10px;overflow:hidden;background:#f1f5f9;box-shadow:0 10px 28px rgba(23,32,46,.12)}
-.ck-sq{border:0;padding:0;margin:0;background:#f1f5f9;display:flex;align-items:center;justify-content:center;cursor:default;font:inherit;-webkit-tap-highlight-color:transparent;position:relative}
-.ck-sq.dark{background:#94a3b8}
-.ck-sq.move{cursor:pointer}
-.ck-sq.move::after{content:'';position:absolute;width:26%;height:26%;border-radius:50%;background:#f59e0b;opacity:.95}
-.ck-sq.sel{outline:3px solid var(--accent);outline-offset:-3px}
-.ck-sq:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
-.ck-pc{width:76%;height:76%;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(.72rem,3.4vw,1.05rem);line-height:1;pointer-events:none}
-.ck-pc.p{background:var(--green);color:#fff;box-shadow:inset -3px -4px 0 rgba(0,0,0,.25)}
-.ck-pc.b{background:#1e293b;color:#fff;box-shadow:inset -3px -4px 0 rgba(0,0,0,.35)}
-.ck-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px}
-.ck-btn{font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:9px;padding:10px 18px;min-height:44px;cursor:pointer}
-.ck-btn:hover{border-color:var(--accent);color:var(--accent)}
-.ck-score{font-size:.85rem;color:var(--muted)}
-
-/* footer */
-.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;border-top:1px solid var(--edge);margin-top:44px;padding:24px 0 30px;color:var(--muted);font-size:.85rem}
-
-@media(max-width:760px){
-  .hero{padding:44px 0 38px}
-  .hero-grid{grid-template-columns:minmax(0,1fr);gap:28px}
-  .avatar-col{order:-1;text-align:left}
-  .avatar{width:150px}
-}
-@media(max-width:560px){
-  .wrap{width:calc(100% - 32px)}
-  .hero{padding:36px 0 30px}
-  .case-body{padding:20px 18px 22px}
-}
-@media print{
-  body{background:#fff;color:#111}
-  .case{box-shadow:none}
-  .avatar{box-shadow:none}
-}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Varun Ravichandran</a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="book.html">Book with me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 <main class="site">
   <header class="hero">
     <div class="wrap hero-grid">
@@ -114,9 +29,10 @@ h2{font-size:clamp(1.7rem,4.2vw,2.2rem);line-height:1.15;margin:8px 0 22px;lette
         <p class="eyebrow">Operations, Data &amp; Applied AI</p>
         <h1>Varun Ravichandran</h1>
         <p class="summary">I build tools that make day-to-day operations easier to run. Here are four systems I built or helped build to cut manual work and make it clearer what needs attention.</p>
-        <nav class="nav" aria-label="On this page">
-          <a class="btn btn-primary" href="#work">View projects</a>
-          <a class="btn" href="#play">Play a game</a>
+        <nav class="nav" aria-label="Featured">
+          <a class="btn btn-primary" href="projects.html">View projects</a>
+          <a class="btn" href="games.html">Play a game</a>
+          <a class="btn" href="book.html">Book with me</a>
         </nav>
       </div>
       <div class="avatar-col">
@@ -126,92 +42,27 @@ h2{font-size:clamp(1.7rem,4.2vw,2.2rem);line-height:1.15;margin:8px 0 22px;lette
     </div>
   </header>
 
-  <div class="wrap checkers-front">
-    <section id="play" aria-labelledby="play-title">
-      <p class="h-label">Interactive</p>
-      <h2 id="play-title">Play a game</h2>
-
-      <article class="case">
-        <div class="case-body">
-          <p class="tag"><span class="case-num">&#9823;</span> Playable in the browser</p>
-          <h3>Checkers</h3>
-          <p class="copy">A checkers game I built in vanilla JavaScript, no libraries. You play green against the computer. Captures are forced, kings move both ways. Tap one of your pieces, then a highlighted square.</p>
-          <p class="ck-status" id="ckStatus" role="status">Loading...</p>
-          <div class="ck-board" id="ckBoard" role="group" aria-label="Checkers board"></div>
-          <div class="ck-row">
-            <button class="ck-btn" id="ckNew" type="button">New game</button>
-            <span class="ck-score" id="ckScore"></span>
-          </div>
-          <p class="tools">JavaScript &middot; CSS grid &middot; no libraries</p>
-        </div>
-      </article>
-    </section>
-  </div>
-
   <div class="wrap main">
-    <section id="work" aria-labelledby="work-title">
-      <p class="h-label">Portfolio</p>
-      <h2 id="work-title">Tools &amp; systems</h2>
-
-      <article class="case">
-        <div class="case-body">
-          <p class="tag"><span class="case-num">01</span> Sales intake prototype</p>
-          <h3>Insurance texting prototype</h3>
-          <p class="copy">A friend and I built a prototype for an insurance sales team. A lead could answer intake questions in a demo conversation, and the details appeared in a lead profile. A dashboard grouped leads by stage, surfaced conversations that needed a person, and tracked callback requests.</p>
-          <ol class="flow" aria-label="How the system works">
-            <li>Collect details in chat</li>
-            <li>Update the lead profile</li>
-            <li>Flag a handoff or callback</li>
-          </ol>
-          <figure class="demo">
-            <video class="video" controls playsinline preload="metadata" src="echo-demo.mp4"></video>
-            <figcaption>Demo walkthrough, 2:02. The leads shown are fictional.</figcaption>
-          </figure>
-          <p class="caveat"><strong>Prototype only.</strong> The demo used fictional leads. Live texting and calendar booking were not connected. Sales KPIs and other integrations were part of the requested scope, not shown in the demo.</p>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-body">
-          <p class="tag"><span class="case-num">02</span> Workflow platform</p>
-          <h3>Operations console</h3>
-          <p class="copy">I helped build an internal console for recurring operations tasks. It pulled in context from different tools, showed teammates who owned the work, and sent changes with business impact to a person for approval before they ran.</p>
-          <ol class="flow" aria-label="How the system works">
-            <li>Gather context</li>
-            <li>Review a proposed action</li>
-            <li>Run the approved change</li>
-          </ol>
-          <p class="tools">Claude &middot; Vercel</p>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-body">
-          <p class="tag"><span class="case-num">03</span> Document intake</p>
-          <h3>Utility document intake and review</h3>
-          <p class="copy">I set up a single place for partners to submit utility forms and emails. I built a classifier that sorted replies into accepted, rejected, or needs review, then used Python and Airflow to load the submission data into Snowflake.</p>
-          <ol class="flow" aria-label="How the system works">
-            <li>Collect forms and emails</li>
-            <li>Classify replies</li>
-            <li>Load the submission record</li>
-          </ol>
-          <p class="tools">Supabase &middot; OpenAI APIs &middot; Python &middot; Airflow &middot; Snowflake</p>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-body">
-          <p class="tag"><span class="case-num">04</span> Data products</p>
-          <h3>Enrollment reporting system</h3>
-          <p class="copy">I built SQL and dbt models in Snowflake and dashboards in Looker to track enrollment volume, status, and exceptions. Weekly dashboards and automated emails replaced the spreadsheet-based reporting process.</p>
-          <ol class="flow" aria-label="How the system works">
-            <li>Model enrollment data</li>
-            <li>Show status and exceptions</li>
-            <li>Send weekly updates</li>
-          </ol>
-          <p class="tools">SQL &middot; dbt &middot; Snowflake &middot; Looker</p>
-        </div>
-      </article>
+    <section aria-labelledby="explore-title">
+      <p class="h-label">Explore</p>
+      <h2 id="explore-title">What's here</h2>
+      <div class="tiles">
+        <a class="tile" href="projects.html">
+          <span class="h-label">Portfolio</span>
+          <h3>Projects</h3>
+          <p>Four tools and systems I built or helped build, with a demo walkthrough.</p>
+        </a>
+        <a class="tile" href="games.html">
+          <span class="h-label">Interactive</span>
+          <h3>Games</h3>
+          <p>Play checkers against the computer, or help a chicken cross the road.</p>
+        </a>
+        <a class="tile" href="book.html">
+          <span class="h-label">Scheduling</span>
+          <h3>Book with me</h3>
+          <p>Online booking is on the way. See what's planned.</p>
+        </a>
+      </div>
     </section>
 
     <footer class="footer">
@@ -220,239 +71,5 @@ h2{font-size:clamp(1.7rem,4.2vw,2.2rem);line-height:1.15;margin:8px 0 22px;lette
     </footer>
   </div>
 </main>
-<script>
-(function(){
-  var boardEl=document.getElementById('ckBoard');
-  var statusEl=document.getElementById('ckStatus');
-  var scoreEl=document.getElementById('ckScore');
-  var newBtn=document.getElementById('ckNew');
-  var board,selected=null,midChain=null,legal=[],turn='p',over=false,busy=false,quietPlies=0;
-
-  function initBoard(){
-    var b=[],r,c;
-    for(r=0;r<8;r++){b.push([]);for(c=0;c<8;c++)b[r].push(0);}
-    for(r=0;r<3;r++)for(c=0;c<8;c++)if((r+c)%2===1)b[r][c]='b';
-    for(r=5;r<8;r++)for(c=0;c<8;c++)if((r+c)%2===1)b[r][c]='p';
-    return b;
-  }
-  function isP(x){return x==='p'||x==='P'}
-  function isB(x){return x==='b'||x==='B'}
-  function dirs(x){
-    if(x==='p')return [[-1,-1],[-1,1]];
-    if(x==='b')return [[1,-1],[1,1]];
-    return [[-1,-1],[-1,1],[1,-1],[1,1]];
-  }
-  function inB(r,c){return r>=0&&r<8&&c>=0&&c<8}
-  function caps(b,r,c){
-    var x=b[r][c],res=[],ds=dirs(x),i;
-    for(i=0;i<ds.length;i++){
-      var r1=r+ds[i][0],c1=c+ds[i][1],r2=r+2*ds[i][0],c2=c+2*ds[i][1];
-      if(!inB(r2,c2)||b[r2][c2]!==0)continue;
-      var mid=b[r1][c1];
-      if(mid&&((isP(x)&&isB(mid))||(isB(x)&&isP(mid))))res.push({from:[r,c],to:[r2,c2],cap:[r1,c1]});
-    }
-    return res;
-  }
-  function movesFor(b,side){
-    var capMoves=[],r,c,x;
-    for(r=0;r<8;r++)for(c=0;c<8;c++){
-      x=b[r][c];
-      if(!x)continue;
-      if(side==='p'?!isP(x):!isB(x))continue;
-      capMoves=capMoves.concat(caps(b,r,c));
-    }
-    if(capMoves.length)return capMoves;
-    var simple=[];
-    for(r=0;r<8;r++)for(c=0;c<8;c++){
-      x=b[r][c];
-      if(!x)continue;
-      if(side==='p'?!isP(x):!isB(x))continue;
-      var ds=dirs(x);
-      for(var i=0;i<ds.length;i++){
-        var r1=r+ds[i][0],c1=c+ds[i][1];
-        if(inB(r1,c1)&&b[r1][c1]===0)simple.push({from:[r,c],to:[r1,c1],cap:null});
-      }
-    }
-    return simple;
-  }
-  function apply(b,m){
-    var nb=b.map(function(row){return row.slice()});
-    var x=nb[m.from[0]][m.from[1]];
-    nb[m.from[0]][m.from[1]]=0;
-    if(m.cap)nb[m.cap[0]][m.cap[1]]=0;
-    var promoted=false;
-    if(x==='p'&&m.to[0]===0){x='P';promoted=true}
-    if(x==='b'&&m.to[0]===7){x='B';promoted=true}
-    nb[m.to[0]][m.to[1]]=x;
-    return {board:nb,promoted:promoted};
-  }
-  function completeMoves(b,side){
-    var first=movesFor(b,side),out=[];
-    first.forEach(function(m){expand(b,m,side,out)});
-    return out;
-  }
-  function expand(b,m,side,out){
-    var res=apply(b,m);
-    if(m.cap&&!res.promoted){
-      var more=caps(res.board,m.to[0],m.to[1]);
-      if(more.length){
-        more.forEach(function(nm){expand(res.board,nm,side,out)});
-        return;
-      }
-    }
-    out.push(res.board);
-  }
-  function val(b){
-    var s=0;
-    for(var r=0;r<8;r++)for(var c=0;c<8;c++){
-      var x=b[r][c];
-      if(x==='b')s+=100;
-      else if(x==='B')s+=280;
-      else if(x==='p')s-=100;
-      else if(x==='P')s-=280;
-    }
-    return s;
-  }
-  function minimax(b,side,depth,alpha,beta){
-    var ms=completeMoves(b,side);
-    if(!ms.length)return side==='b'?100000+depth:-100000-depth;
-    if(depth===0)return val(b);
-    var i;
-    if(side==='b'){
-      var best=-Infinity;
-      for(i=0;i<ms.length;i++){
-        best=Math.max(best,minimax(ms[i],'p',depth-1,alpha,beta));
-        alpha=Math.max(alpha,best);
-        if(beta<=alpha)break;
-      }
-      return best;
-    }
-    var best=Infinity;
-    for(i=0;i<ms.length;i++){
-      best=Math.min(best,minimax(ms[i],'b',depth-1,alpha,beta));
-      beta=Math.min(beta,best);
-      if(beta<=alpha)break;
-    }
-    return best;
-  }
-  function pieceCounts(){
-    var p=0,b=0;
-    for(var r=0;r<8;r++)for(var c=0;c<8;c++){
-      if(isP(board[r][c]))p++;
-      else if(isB(board[r][c]))b++;
-    }
-    return [p,b];
-  }
-  function setStatus(t){statusEl.textContent=t}
-  function findLegal(r,c){
-    for(var i=0;i<legal.length;i++)if(legal[i].to[0]===r&&legal[i].to[1]===c)return legal[i];
-    return null;
-  }
-  function render(){
-    boardEl.innerHTML='';
-    var c=pieceCounts();
-    scoreEl.textContent='You: '+c[0]+' pieces · Computer: '+c[1];
-    var dests={};
-    legal.forEach(function(m){dests[m.to[0]+','+m.to[1]]=true});
-    for(var r=0;r<8;r++){
-      for(var c=0;c<8;c++){
-        (function(r,c){
-          var sq=document.createElement('button');
-          sq.type='button';
-          sq.className='ck-sq'+(((r+c)%2===1)?' dark':'');
-          var x=board[r][c];
-          var label='empty square';
-          if(x){
-            var pc=document.createElement('span');
-            pc.className='ck-pc '+(isP(x)?'p':'b');
-            if(x==='P'||x==='B')pc.textContent='K';
-            pc.setAttribute('aria-hidden','true');
-            sq.appendChild(pc);
-            label=(isP(x)?'your ':'computer ')+((x==='P'||x==='B')?'king':'piece')+' at row '+(r+1)+', column '+(c+1);
-          }
-          if(selected&&selected[0]===r&&selected[1]===c)sq.classList.add('sel');
-          if(dests[r+','+c]){sq.classList.add('move');label='move to row '+(r+1)+', column '+(c+1)}
-          sq.setAttribute('aria-label',label);
-          sq.addEventListener('click',function(){onSquare(r,c)});
-          boardEl.appendChild(sq);
-        })(r,c);
-      }
-    }
-  }
-  function onSquare(r,c){
-    if(over||busy||turn!=='p')return;
-    var m=findLegal(r,c);
-    if(m){doStep(m);return}
-    if(midChain)return;
-    var x=board[r][c];
-    if(x&&isP(x)){
-      selected=[r,c];
-      legal=movesFor(board,'p').filter(function(mv){return mv.from[0]===r&&mv.from[1]===c});
-      if(!legal.length)selected=null;
-      render();
-    }
-  }
-  function doStep(m){
-    var res=apply(board,m);
-    board=res.board;
-    quietPlies=(m.cap||res.promoted)?0:quietPlies+1;
-    if(m.cap&&!res.promoted){
-      var more=caps(board,m.to[0],m.to[1]);
-      if(more.length){
-        midChain=m.to;
-        selected=m.to;
-        legal=more;
-        setStatus('Jump again, captures are forced.');
-        render();
-        return;
-      }
-    }
-    midChain=null;selected=null;legal=[];
-    turn='b';
-    render();
-    setStatus('The computer is thinking...');
-    busy=true;
-    setTimeout(botMove,380);
-  }
-  function botMove(){
-    var ms=completeMoves(board,'b');
-    if(!ms.length){busy=false;endGame('p');return}
-    var best=-Infinity,chosen=[],i;
-    for(i=0;i<ms.length;i++){
-      var s=minimax(ms[i],'p',4,-Infinity,Infinity);
-      if(s>best){best=s;chosen=[ms[i]]}
-      else if(s===best)chosen.push(ms[i]);
-    }
-    board=chosen[Math.floor(Math.random()*chosen.length)];
-    quietPlies++;
-    busy=false;
-    afterBot();
-  }
-  function afterBot(){
-    var ms=movesFor(board,'p');
-    if(!ms.length||pieceCounts()[0]===0){endGame('b');return}
-    if(quietPlies>=60){over=true;setStatus('Draw, no captures in 60 moves. Start a new game to replay.');render();return}
-    turn='p';
-    setStatus('Your move, you are green.');
-    render();
-  }
-  function endGame(winner){
-    over=true;
-    if(winner==='p')setStatus('Game over, you win. Start a new game to play again.');
-    else setStatus('Game over, the computer wins. Start a new game to play again.');
-    render();
-  }
-  function newGame(){
-    board=initBoard();
-    selected=null;midChain=null;legal=[];
-    turn='p';over=false;busy=false;quietPlies=0;
-    setStatus('Your move: you are green, the computer is dark navy. Captures are forced.');
-    render();
-  }
-  newBtn.addEventListener('click',newGame);
-  newGame();
-})();
-
-</script>
 </body>
 </html>
