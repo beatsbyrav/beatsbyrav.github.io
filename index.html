@@ -143,6 +143,35 @@ h2::before{content:'## ';color:var(--purple)}
 <body>
 <div class="backdrop" aria-hidden="true"></div>
 <main class="site">
+  <header class="hero wrap">
+    <div class="term">
+      <div class="term-bar">
+        <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+        <span class="term-title">varun@portfolio: ~/about</span>
+      </div>
+      <div class="term-body">
+        <div class="hero-grid">
+          <div>
+            <p class="t-line"><span class="prompt">varun@portfolio</span>:<span class="path">~</span>$ <span class="cmd">whoami</span></p>
+            <div class="t-out">
+              <h1><span class="fn">build</span>(<span class="str">"Varun Ravichandran"</span>)</h1>
+              <p class="summary"><span class="kw">return</span> tools that make day-to-day operations easier to run. Here are four systems I built or helped build to cut manual work and make it clearer what needs attention.</p>
+            </div>
+                        <nav class="nav" aria-label="On this page">
+              <a href="#work">./view-projects.sh <span aria-hidden="true">&darr;</span></a>
+              <a href="#play">./play-checkers.sh <span aria-hidden="true">&darr;</span></a>
+            </nav>
+          </div>
+          <div class="avatar-col">
+            <img class="avatar" src="profile-photo.png" alt="Portrait of Varun Ravichandran" width="220" height="220">
+            <p class="avatar-cap">~/.profile/photo.png</p>
+          </div>
+        </div>
+        <p class="t-line" style="margin-top:22px"><span class="prompt">varun@portfolio</span>:<span class="path">~</span>$ <span class="cursor" aria-hidden="true"></span></p>
+      </div>
+    </div>
+  </header>
+
   <div class="wrap checkers-front">
     <section id="play" aria-labelledby="play-title">
       <p class="h-label">interactive</p>
@@ -166,34 +195,6 @@ h2::before{content:'## ';color:var(--purple)}
     </section>
   </div>
 
-  <header class="hero wrap">
-    <div class="term">
-      <div class="term-bar">
-        <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
-        <span class="term-title">varun@portfolio: ~/about</span>
-      </div>
-      <div class="term-body">
-        <div class="hero-grid">
-          <div>
-            <p class="t-line"><span class="prompt">varun@portfolio</span>:<span class="path">~</span>$ <span class="cmd">whoami</span></p>
-            <div class="t-out">
-              <h1><span class="fn">build</span>(<span class="str">"Varun Ravichandran"</span>)</h1>
-              <p class="summary"><span class="kw">return</span> tools that make day-to-day operations easier to run. Here are four systems I built or helped build to cut manual work and make it clearer what needs attention.</p>
-            </div>
-                        <nav class="nav" aria-label="On this page">
-              <a href="#work">./view-projects.sh <span aria-hidden="true">&darr;</span></a>
-              <a href="#play">./play-checkers.sh <span aria-hidden="true">&uarr;</span></a>
-            </nav>
-          </div>
-          <div class="avatar-col">
-            <img class="avatar" src="profile-photo.png" alt="Portrait of Varun Ravichandran" width="220" height="220">
-            <p class="avatar-cap">~/.profile/photo.png</p>
-          </div>
-        </div>
-        <p class="t-line" style="margin-top:22px"><span class="prompt">varun@portfolio</span>:<span class="path">~</span>$ <span class="cursor" aria-hidden="true"></span></p>
-      </div>
-    </div>
-  </header>
 
   <div class="wrap main">
     <section id="work" aria-labelledby="work-title">
