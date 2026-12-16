@@ -100,6 +100,7 @@ h2::before{content:'## ';color:var(--purple)}
 
 
 /* checkers game */
+.checkers-front{padding-top:clamp(22px,4vw,40px)}
 .ck-status{margin:14px 0 12px;font-size:.86rem;color:var(--green);background:var(--bg3);border:1px solid var(--edge);border-radius:7px;padding:9px 12px;overflow-wrap:break-word}
 .ck-board{display:grid;grid-template-columns:repeat(8,1fr);width:min(100%,440px);margin-inline:auto;aspect-ratio:1/1;border:1px solid var(--edge);border-radius:9px;overflow:hidden;background:var(--bg2);box-shadow:0 14px 36px rgba(0,0,0,.4)}
 .ck-sq{border:0;padding:0;margin:0;background:var(--bg3);display:flex;align-items:center;justify-content:center;cursor:default;font:inherit;-webkit-tap-highlight-color:transparent}
@@ -142,6 +143,29 @@ h2::before{content:'## ';color:var(--purple)}
 <body>
 <div class="backdrop" aria-hidden="true"></div>
 <main class="site">
+  <div class="wrap checkers-front">
+    <section id="play" aria-labelledby="play-title">
+      <p class="h-label">interactive</p>
+      <h2 id="play-title">Play a game</h2>
+
+      <article class="case">
+        <div class="case-bar"><span class="ext">js</span> &middot; checkers.js</div>
+        <div class="case-body">
+          <p class="tag">playable-in-browser</p>
+          <h3>Checkers</h3>
+          <p class="copy">A checkers game I built in vanilla JavaScript, no libraries. You play green against the computer. Captures are forced, kings move both ways. Tap one of your pieces, then a highlighted square.</p>
+          <p class="ck-status" id="ckStatus" role="status">$ loading...</p>
+          <div class="ck-board" id="ckBoard" role="group" aria-label="Checkers board"></div>
+          <div class="ck-row">
+            <button class="ck-btn" id="ckNew" type="button">$ new-game</button>
+            <span class="ck-score" id="ckScore"></span>
+          </div>
+          <p class="tools">JavaScript &middot; CSS grid &middot; no libraries</p>
+        </div>
+      </article>
+    </section>
+  </div>
+
   <header class="hero wrap">
     <div class="term">
       <div class="term-bar">
@@ -158,7 +182,7 @@ h2::before{content:'## ';color:var(--purple)}
             </div>
                         <nav class="nav" aria-label="On this page">
               <a href="#work">./view-projects.sh <span aria-hidden="true">&darr;</span></a>
-              <a href="#play">./play-checkers.sh <span aria-hidden="true">&darr;</span></a>
+              <a href="#play">./play-checkers.sh <span aria-hidden="true">&uarr;</span></a>
             </nav>
           </div>
           <div class="avatar-col">
@@ -237,28 +261,6 @@ h2::before{content:'## ';color:var(--purple)}
             <li>Send weekly updates</li>
           </ol>
           <p class="tools">SQL · dbt · Snowflake · Looker</p>
-        </div>
-      </article>
-    </section>
-
-
-    <section id="play" aria-labelledby="play-title">
-      <p class="h-label">interactive</p>
-      <h2 id="play-title">Play a game</h2>
-
-      <article class="case">
-        <div class="case-bar"><span class="ext">js</span> &middot; checkers.js</div>
-        <div class="case-body">
-          <p class="tag">playable-in-browser</p>
-          <h3>Checkers</h3>
-          <p class="copy">A checkers game I built in vanilla JavaScript, no libraries. You play green against the computer. Captures are forced, kings move both ways. Tap one of your pieces, then a highlighted square.</p>
-          <p class="ck-status" id="ckStatus" role="status">$ loading...</p>
-          <div class="ck-board" id="ckBoard" role="group" aria-label="Checkers board"></div>
-          <div class="ck-row">
-            <button class="ck-btn" id="ckNew" type="button">$ new-game</button>
-            <span class="ck-score" id="ckScore"></span>
-          </div>
-          <p class="tools">JavaScript &middot; CSS grid &middot; no libraries</p>
         </div>
       </article>
     </section>
