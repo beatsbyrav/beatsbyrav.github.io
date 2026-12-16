@@ -9,8 +9,8 @@
   --accent:#9bbcff;
   --accent-soft:#152343;
   --accent-edge:#425578;
-  --primary:#1d4ed8;
-  --primary-hover:#1a45c2;
+  --primary:#f97316;
+  --primary-hover:#fb923c;
   --green:#15803d;
   --amber:#ffc477;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
@@ -43,10 +43,10 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .avatar{width:min(220px,52vw);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50%;border:4px solid var(--bg);box-shadow:0 0 0 1px var(--edge);display:block}
 .avatar-cap{margin-top:12px;font-size:.8rem;color:var(--muted)}
 .nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;border-radius:9px;border:1px solid var(--control-edge);padding:10px 20px;font-size:.95rem;font-weight:600;text-decoration:none;background:var(--card);color:var(--ink);transition:box-shadow .15s ease,border-color .15s ease}
-.btn:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(23,32,46,.08);text-decoration:none}
-.btn-primary{background:var(--primary);border-color:var(--accent);color:#fff}
-.btn-primary:hover{background:var(--primary-hover);border-color:var(--accent);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;border-radius:9px;border:1px solid var(--primary);padding:10px 20px;font-size:.95rem;font-weight:600;text-decoration:none;background:var(--card);color:var(--primary);transition:box-shadow .15s ease,border-color .15s ease}
+.btn:hover{border-color:var(--primary-hover);color:var(--primary-hover);box-shadow:0 4px 14px rgba(23,32,46,.08);text-decoration:none}
+.btn-primary{background:var(--primary);border-color:var(--primary);color:#000}
+.btn-primary:hover{background:var(--primary-hover);border-color:var(--primary-hover);color:#000}
 
 /* inner page header */
 .page-head{background:var(--bg);border-bottom:1px solid var(--edge);padding:44px 0 36px}
@@ -92,9 +92,9 @@ h2{font-size:clamp(1.7rem,4.2vw,2.2rem);line-height:1.15;margin:8px 0 22px;lette
 /* games shared */
 .game-status{margin:16px 0 14px;font-size:.9rem;font-weight:600;color:var(--ink);background:var(--accent-soft);border:1px solid var(--accent-edge);border-radius:8px;padding:11px 14px;overflow-wrap:break-word}
 .game-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px}
-.game-btn{font:inherit;font-size:.9rem;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--control-edge);border-radius:9px;padding:10px 18px;min-height:44px;cursor:pointer}
-.game-btn:hover{border-color:var(--accent);color:var(--accent)}
-.game-btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.game-btn{font:inherit;font-size:.9rem;font-weight:600;color:var(--primary);background:var(--card);border:1px solid var(--primary);border-radius:9px;padding:10px 18px;min-height:44px;cursor:pointer}
+.game-btn:hover{border-color:var(--primary-hover);color:var(--primary-hover)}
+.game-btn:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
 .game-score{font-size:.85rem;color:var(--muted)}
 
 /* checkers game */
@@ -113,9 +113,9 @@ h2{font-size:clamp(1.7rem,4.2vw,2.2rem);line-height:1.15;margin:8px 0 22px;lette
 .ch-stage{width:min(100%,480px);margin-inline:auto}
 .ch-canvas{display:block;width:100%;height:auto;border:1px solid var(--edge);border-radius:10px;background:#e7f4e4;box-shadow:0 10px 28px rgba(23,32,46,.12);touch-action:none}
 .ch-pad{display:grid;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(2,56px);gap:8px;justify-content:center;margin-top:14px}
-.ch-pad button{font:inherit;font-size:1.25rem;font-weight:700;color:var(--ink);background:var(--card);border:1px solid var(--control-edge);border-radius:10px;min-height:56px;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.ch-pad button:hover{border-color:var(--accent);color:var(--accent)}
-.ch-pad button:active{background:var(--accent-soft)}
+.ch-pad button{font:inherit;font-size:1.25rem;font-weight:700;color:var(--primary);background:var(--card);border:1px solid var(--primary);border-radius:10px;min-height:56px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ch-pad button:hover{border-color:var(--primary-hover);color:var(--primary-hover)}
+.ch-pad button:active{background:var(--primary);color:#000}
 .ch-pad .up{grid-column:2;grid-row:1}
 .ch-pad .left{grid-column:1;grid-row:2}
 .ch-pad .down{grid-column:2;grid-row:2}
@@ -145,3 +145,4 @@ h2{font-size:clamp(1.7rem,4.2vw,2.2rem);line-height:1.15;margin:8px 0 22px;lette
   .case{box-shadow:none}
   .avatar{box-shadow:none}
 }
+
